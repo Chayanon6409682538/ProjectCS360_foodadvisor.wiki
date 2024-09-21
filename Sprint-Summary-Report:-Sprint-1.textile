@@ -12,8 +12,8 @@
 ใน Sprint 1 กลุ่มของเราได้ทำงานดังนี้: 
 **1. หา Repository ที่จะนำมาพัฒนา:** ทีมของเราตกลงกันว่าจะหา Repository ของคนอื่นที่สามารถทำงานได้ส่วนหนึ่งมาพัฒนาต่อยอด ไม่ได้เรื่มสร้าง Project ใหม่กันเอง
   <pre><code></code></pre>○ ทุกคน: แต่ละคนหา Repository ที่น่าสนใจและสามารถ Demo ได้มาคนละอย่างน้อย 1 Project เพื่อนำมาโหวตว่าจำพัฒนา Project ไหนต่อ
-  ○ ทุกคน: ทีมของเราได้ Fork repository จากต้นฉบับมายัง Repository ของกลุ่มบน Github โดยใช้บัญชีของ Rifle
-  ○ Rifle: Setup repository ของกลุ่มโดยการ fork มาจาก repository ต้นฉบับ และตั้งค่าการอณุญาติสิทธิ์การเข้าถึงของสมาชิกในทีม 
+  <pre><code></code></pre> ○ ทุกคน: ทีมของเราได้ Fork repository จากต้นฉบับมายัง Repository ของกลุ่มบน Github โดยใช้บัญชีของ Rifle
+  <pre><code></code></pre>○ Rifle: Setup repository ของกลุ่มโดยการ fork มาจาก repository ต้นฉบับ และตั้งค่าการอณุญาติสิทธิ์การเข้าถึงของสมาชิกในทีม 
   ○ ทุกคน: ทำการ clone repository ที่ Rifle ได้ fork มาที่เครื่องของตนเอง และยืนยันว่าทุกคนสามารถเข้าถึง repository ได้
 **2. Local Setup: **ทีมได้clone repository ที่ fork มาไปยังเครื่องของสมาชิกทุกคน และทำการติดตั้ง dependencies ต่างๆ ที่จำเป็น เช่น Node.js และ npm packages 
   ○ Rifle: ลองติดตั้งและรัน application ตามคำแนะนำใน Readme จาก repository ต้นฉบับ
