@@ -1,49 +1,50 @@
-Sprint Summary Report: Sprint 2
+# Sprint Summary Report: Sprint 2
 
-ชื่อกลุ่ม: Pakpok
+### ชื่อกลุ่ม: Pakpok
 
-สมาชิกในกลุ่ม: 
+### สมาชิกในกลุ่ม: 
 1. นายศักรพงศ์ พิพัฒน์พรชัยกุล 6309545033 (พอตเตอร์)
 2. นายชญานนท์ ขันฤทธิ์ 6409682538 (ไรเฟิล)
 3. นายศุภกร อูปแก้ว 6409682918 (ต้า)
 4. นางสาวอนัลลีนา ลิภา 6409682942 (ฟ้า)
 
-ช่วงเวลาดำเนินงาน: ตั้งแต่วันที่ 21 ตุลาคม 2567 ถึงวันที่ 30 ตุลาคม 2567
+### ช่วงเวลาดำเนินงาน: 
+วันที่ 21 ตุลาคม 2567 ถึงวันที่ 30 ตุลาคม 2567
 
-การสรุปงานที่ทำใน Sprint (Summary of Tasks Completed) 
+## การสรุปงานที่ทำใน Sprint (Summary of Tasks Completed) 
 
 ใน Sprint 2 กลุ่มของเราได้ทำงานดังนี้: 
 
 1. พัฒนา Feature ใหม่ : ทีมของเราได้ตัดสินใจว่าจะพัฒนาระบบ Menu ร้านอาหาร ที่สามารถอ่านข้อมูลเมนูจาก database ได้ เพิ่มเมนูใหม่ได้ ลบเมนูได้  และแก้ไขและอัพเดตข้อมูลเมนูใหม่ได้ 
-ต้า: ออกแบบเมนูที่จะแสดงในหน้าร้านอาหารแต่ละร้าน ออกแบบ Menu Editor ที่เป็นเมนูเอาไว้จัดการกับเมนูของแต่ละร้าน พัฒนาระบบ frontend ของ Menu และ Menu Editor และฟังก์ชันที่ใช้ api เชื่อมต่อกับ backend ของ strapi
-ฟ้า: ทำการ research เกี่ยวกับฟังก์ชันที่ใช้ api 
+* ต้า: ออกแบบเมนูที่จะแสดงในหน้าร้านอาหารแต่ละร้าน ออกแบบ Menu Editor ที่เป็นเมนูเอาไว้จัดการกับเมนูของแต่ละร้าน พัฒนาระบบ frontend ของ Menu และ Menu Editor และฟังก์ชันที่ใช้ api เชื่อมต่อกับ backend ของ strapi
+* ฟ้า: ทำการ research เกี่ยวกับฟังก์ชันที่ใช้ api 
 
 2. พัฒนา Automate Tests: 
-ต้า: พัฒนา test cases เพื่อทดสอบการทำงานของ menu-services 
-ไรเฟิล:  - ทดลองนำ Integration test จากตัวอย่างของพี่ TA มาใช้ในโปรเจค 
+* ต้า: พัฒนา test cases เพื่อทดสอบการทำงานของ menu-services 
+* ไรเฟิล:  - ทดลองนำ Integration test จากตัวอย่างของพี่ TA มาใช้ในโปรเจค 
 - ช่วยกันทำส่วน Unit test ของแต่ละฟังก์ชั่นกับต้าซึ่งจะ test ไฟล์ menu-services ที่มีฟังก์ชั่นที่ใช้ API สำหรับรับส่งข้อมูลของ menu ไฟล์สำหรับเทสคือไฟล์ menu.test.js จะมีทั้ง test case สำหรับทดสอบความถูกต้องของข้อมูลที่รับส่งและ error handlig เมื่อเกิดข้อผิดพลาด
 - ตรวจสอบ test case ในไฟล์ menu.test.js และทดลอง run test ในเครื่อง local
 
 3. การตั้งค่า GitHub Actions Workflow: 
-ไรเฟิล: สร้าง workflow ของโปรเจคสำหรับใช้กับ Github Actions โดยการเขียนไฟล์ github-actions-demo.yml ซึ่งประกอบไปด้วย 
-- ชื่อของ workflow
-- trigger events
-- os matrix และ node version matrix
-- jobs และ step การทำงานของ workflow
-- check code สำหรับ clone repository มายัง runner
-- set node แต่ละ version ตาม matrix
-- install dependencies และ build project
-- การรัน unit test ของ project
+* ไรเฟิล: สร้าง workflow ของโปรเจคสำหรับใช้กับ Github Actions โดยการเขียนไฟล์ github-actions-demo.yml ซึ่งประกอบไปด้วย 
+  - ชื่อของ workflow
+  - trigger events
+  - os matrix และ node version matrix
+  - jobs และ step การทำงานของ workflow
+  - check code สำหรับ clone repository มายัง runner
+  - set node แต่ละ version ตาม matrix
+  - install dependencies และ build project
+  - การรัน unit test ของ project
 
 4. ปรับปรุง README.md ของ Repository: ทีมได้ดำเนินการพัฒนาและปรับปรุง README.md ใน repository
-ฟ้า: - ได้มีการอธิบายเพิ่มเติมในหน้า README.md ของ Repository ว่าใช้เครื่องมือ jest, supertest, และ strapi สําหรับการทดสอบ รวมทั้งการติดตั้งซอฟต์แวร์ที่จําเป็นกับการตั้งค่า รวมถึงอธิบายว่าไฟล์ทดสอบจะอยู่ในส่วน client คือไฟล์ menu.test.js และอธิบายการดูผลการทดสอบ การเพิ่มการทดสอบใหม่ในอนาคต 
-- ได้อธิบายขั้นตอนที่ CI pipeline ทำงานในแต่ละครั้งโดยได้รับคำแนะนำจากไรเฟิลที่เป็นคนสร้าง workflow และระบุไฟล์YAML ที่ใช้ตั้งค่า GitHub Actions หรือเครื่องมือ CI อื่น ๆ, วิธีการทำงานเชื่อมการ push โค้ดหรือ pull request, รวมถึงแสดงวิธีการเรียกใช้ชุดการทดสอบในเครื่องและการทำงานของ CI pipeline
-ไรเฟิล: อธิบายการทำงานของการทำ Automate test ของโปรเจคและ CI pipeline ของโปรเจค
-ทุกคน: ร่วมกันอธิบายวิธีการดูผลลัพธ์การทดสอบที่ได้จาก CI pipeline ในหน้า GitHub หรือใน Terminal หลังจากการรันการทดสอบ
+* ฟ้า:  ได้มีการอธิบายเพิ่มเติมในหน้า README.md ของ Repository ว่าใช้เครื่องมือ jest, supertest, และ strapi สําหรับการทดสอบ รวมทั้งการติดตั้งซอฟต์แวร์ที่จําเป็นกับการตั้งค่า รวมถึงอธิบายว่าไฟล์ทดสอบจะอยู่ในส่วน client คือไฟล์ menu.test.js และอธิบายการดูผลการทดสอบ การเพิ่มการทดสอบใหม่ในอนาคต 
+     - ได้อธิบายขั้นตอนที่ CI pipeline ทำงานในแต่ละครั้งโดยได้รับคำแนะนำจากไรเฟิลที่เป็นคนสร้าง workflow และระบุไฟล์YAML ที่ใช้ตั้งค่า GitHub Actions หรือเครื่องมือ CI อื่น ๆ, วิธีการทำงานเชื่อมการ push โค้ดหรือ pull request, รวมถึงแสดงวิธีการเรียกใช้ชุดการทดสอบในเครื่องและการทำงานของ CI pipeline
+* ไรเฟิล: อธิบายการทำงานของการทำ Automate test ของโปรเจคและ CI pipeline ของโปรเจค
+* ทุกคน: ร่วมกันอธิบายวิธีการดูผลลัพธ์การทดสอบที่ได้จาก CI pipeline ในหน้า GitHub หรือใน Terminal หลังจากการรันการทดสอบ
 
 
 
-การวิเคราะห์ปัญหาและการแก้ไข (Problem Analysis and Solutions) 
+## การวิเคราะห์ปัญหาและการแก้ไข (Problem Analysis and Solutions) 
 
 1. ปัญหาในการพัฒนา Feature ใหม่ : 
 ปัญหา: ไม่เข้าใจโครงสร้างโค้ดของโปรเจคต้นแบบ
@@ -63,7 +64,7 @@ Sprint Summary Report: Sprint 2
 
 
 
-การประเมินผลของทีม (Team Evaluation) 
+## การประเมินผลของทีม (Team Evaluation) 
 
 1. การทำงานร่วมกัน: 
 ทีมทำงานร่วมกันอย่างมีประสิทธิภาพ โดยมีการแบ่งหน้าที่ชัดเจนตามงาน คือ หน้าที่พัฒนา feature ใหม่, พัฒนา automate test, สร้าง CI pipeline , และ ปรับปรุง Readme ของ repository
@@ -75,7 +76,7 @@ Sprint Summary Report: Sprint 2
 
 
 
-การวิเคราะห์การทำงานของทีมและบทเรียนที่ได้(Team Collaboration and Lessons Learned) 
+## การวิเคราะห์การทำงานของทีมและบทเรียนที่ได้(Team Collaboration and Lessons Learned) 
 
 1. การทำงานเป็นทีม: 
 สมาชิกในทีมประมาทในการวางแผนในการทำงาน sprint2 เลยเกิดความล่าช้าในการทำงาน
