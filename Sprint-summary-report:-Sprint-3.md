@@ -10,7 +10,7 @@
 ใน Sprint 3 กลุ่มของเราได้ทำงานดังนี้:
 1. Docker Container: ทีมของเราได้สร้างและตรวจสอบ Dockerfile สำหรับ Frontend และ Backend พร้อมทั้งทดสอบการสร้างและรัน Container เพื่อให้แน่ใจว่าทำงานได้ตามที่ออกแบบ
 * ต้า: จัดเตรียม Dockerfile และตรวจสอบการทำงานของ Container เบื้องต้น
-* ไรเฟิล: จัดเตรียม Dockerfile สำหรับ Backend และ Frontend และตรวจสอบการทำงานของ Container เบื้องต้น
+* ไรเฟิล: จัดเตรียม Dockerfile สำหรับ Backend และ Frontend 
 * ไรเฟิล:  เพิ่ม Token และ Username ของ Docker ไว้ใน Github Secret
 * ทุกคน: ตรวจสอบความถูกต้องและการทำงานของ Dockerfile ทั้ง Frontend และ Backend เพื่อให้มั่นใจว่าสามารถทำงานได้ตามที่คาดหวัง
 2. CI Docker: ทีมได้ตั้งค่า Pipeline บน GitHub Actions สำหรับการตรวจสอบและสร้าง Docker Image อัตโนมัติ และทดสอบว่า Pipeline ทำงานได้ถูกต้อง
@@ -29,15 +29,15 @@
 * ฟ้า: จัดทำเอกสารสรุป Sprint และแชร์ให้ทีมทบทวนก่อนประชุม
 
 ### การวิเคราะห์ปัญหาและการแก้ไข (Problem Analysis and Solutions)
-1. ปัญหาในการ: 
-* ปัญหา: 
-* การแก้ไข: 
-2. ปัญหาในการ: 
-* ปัญหา: 
-* การแก้ไข: 
-3. ปัญหาในการ: 
-* ปัญหา: 
-* การแก้ไข: 
+1. ปัญหาในการเชื่อมต่อ frontend กับ backend: 
+* ปัญหา: เชื่อมต่อ frontend กับ backend ไม่ได้หลังจาก deploy ผ่าน CI/CD pipeline เนื่องจาก client ไปดึง .env ที่เป็น default ที่ได้จากตอน build มาใช้
+* การแก้ไข: แก้โดยใช้ option -e ตอนรัน docker เพื่อเป็นการกำหนดค่าใน .env และ build project ตอนรัน docker
+2. ปัญหาในการรันคำสั่ง docker run ใน yaml file ในขั้นตอนการ deploy code ใน workflow ไม่ได้:
+* ปัญหา: Syntax ใน yaml file ผิดเนื่องจากมีช่องว่างอยู่หลังสุดของคำสั่ง ทำให้เกิด syntax error
+* การแก้ไข: แก้ syntax ให้ถูกต้อง
+3. ปัญหาในการไม่สามารเพิ่ม strapi upload plugin ไปในโปรเจคได้: 
+* ปัญหา: ไม่สามารถเพิ่ม strapi upload plugin เพราะ node veriosin 16 not compatible 
+* การแก้ไข: ใช้วิทีเดิมในการอัปโหลดรูป
 
 ### การประเมินผลของทีม (Team Evaluation)
 * การทำงานร่วมกัน: ทีมทำงานร่วมกันอย่างมีประสิทธิภาพ โดยมีการแบ่งหน้าที่ชัดเจนตามงาน คือ หน้าที่สร้าง Dockerfile, สร้าง CI pipeline , และ ปรับปรุง Readme ของ repository สมาชิกทีมแต่ละคนมีส่วนร่วมในการทำงาน และร่วมกันช่วยเหลือในการแก้ไขปัญหาที่เกิดขึ้น
